@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # lavarias_mobprog
 
 A new Flutter project.
@@ -28,3 +29,6 @@ For future Flutter development, I will make sure to keep Flutter and its depende
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# lavarias-mobprog
+>>>>>>> 7d6fbffccc381edd0980885336b39d4e2855fb16
