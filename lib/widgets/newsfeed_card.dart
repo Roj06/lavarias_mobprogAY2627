@@ -10,7 +10,7 @@ class NewsFeedCard extends StatelessWidget {
   final int numOfLikes;
   final int numOfComments;
   final int numOfShares;
-  final bool hasImage;
+  final String? imagePath;
 
   const NewsFeedCard({
     super.key,
@@ -19,12 +19,13 @@ class NewsFeedCard extends StatelessWidget {
     this.numOfLikes = 0,
     this.numOfComments = 0,
     this.numOfShares = 0,
-    this.hasImage = false,
+    this.imagePath,
     required this.date,
   });
 
   @override
   Widget build(BuildContext context) {
+    final imagePath = this.imagePath;
     return Card(
       margin: EdgeInsets.all(ScreenUtil().setSp(10)),
       child: Padding(
@@ -37,10 +38,10 @@ class NewsFeedCard extends StatelessWidget {
               children: [
                 CircleAvatar(
                   radius: ScreenUtil().setSp(18),
-                  backgroundColor: fbLightPrimary,
+                  backgroundColor: brandLight,
                   child: Icon(
                     Icons.person,
-                    color: fbDarkPrimary,
+                    color: brandDark,
                     size: ScreenUtil().setSp(22),
                   ),
                 ),
@@ -85,14 +86,14 @@ class NewsFeedCard extends StatelessWidget {
               color: Colors.black,
             ),
             SizedBox(height: ScreenUtil().setHeight(5)),
-            hasImage == true
+            imagePath != null
                 ? ClipRRect(
                     borderRadius: BorderRadius.circular(ScreenUtil().setSp(4)),
                     child: SizedBox(
                       height: ScreenUtil().setHeight(220),
                       width: double.infinity,
                       child: Image.asset(
-                        'lib/widgets/Pinterest.jpg',
+                        imagePath,
                         fit: BoxFit.cover,
                         errorBuilder: (context, error, stackTrace) =>
                             const Placeholder(
@@ -117,7 +118,7 @@ class NewsFeedCard extends StatelessWidget {
                       Icon(
                         Icons.thumb_up,
                         size: ScreenUtil().setSp(14),
-                        color: fbPrimary,
+                        color: brandPrimary,
                       ),
                       SizedBox(width: ScreenUtil().setWidth(4)),
                       CustomText(
@@ -160,12 +161,12 @@ class NewsFeedCard extends StatelessWidget {
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        const Icon(Icons.thumb_up, color: fbDarkPrimary),
+                        const Icon(Icons.thumb_up, color: brandDark),
                         SizedBox(width: ScreenUtil().setWidth(5)),
                         CustomText(
                           text: numOfLikes.toString(),
                           fontSize: ScreenUtil().setSp(12),
-                          color: fbDarkPrimary,
+                          color: brandDark,
                         ),
                       ],
                     ),
@@ -179,12 +180,12 @@ class NewsFeedCard extends StatelessWidget {
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        const Icon(Icons.comment, color: fbDarkPrimary),
+                        const Icon(Icons.comment, color: brandDark),
                         SizedBox(width: ScreenUtil().setWidth(5)),
                         CustomText(
                           text: 'Comment',
                           fontSize: ScreenUtil().setSp(12),
-                          color: fbDarkPrimary,
+                          color: brandDark,
                         ),
                       ],
                     ),
@@ -198,12 +199,12 @@ class NewsFeedCard extends StatelessWidget {
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        const Icon(Icons.redo, color: fbDarkPrimary),
+                        const Icon(Icons.redo, color: brandDark),
                         SizedBox(width: ScreenUtil().setWidth(5)),
                         CustomText(
                           text: 'Share',
                           fontSize: ScreenUtil().setSp(12),
-                          color: fbDarkPrimary,
+                          color: brandDark,
                         ),
                       ],
                     ),
@@ -215,10 +216,10 @@ class NewsFeedCard extends StatelessWidget {
               children: [
                 CircleAvatar(
                   radius: ScreenUtil().setSp(12),
-                  backgroundColor: fbLightPrimary,
+                  backgroundColor: brandLight,
                   child: Icon(
                     Icons.person,
-                    color: fbDarkPrimary,
+                    color: brandDark,
                     size: ScreenUtil().setSp(14),
                   ),
                 ),
@@ -231,7 +232,7 @@ class NewsFeedCard extends StatelessWidget {
                     alignment: Alignment.centerLeft,
                     height: ScreenUtil().setHeight(25),
                     decoration: BoxDecoration(
-                      color: Colors.grey[200],
+                      color: brandLight,
                       borderRadius: BorderRadius.all(
                         Radius.circular(ScreenUtil().setSp(10)),
                       ),

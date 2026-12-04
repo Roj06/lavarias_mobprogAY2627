@@ -20,3 +20,10 @@ flutter:
   uses-material-design: true
   assets:
     - lib/widgets/Pinterest.jpg
+    - lib/widgets/1.jpg
+    - lib/widgets/2.jpg
+    - lib/widgets/3.jpg
+    - lib/widgets/4.jpg
+    - lib/widgets/5.jpg
+    - lib/widgets/6.jpg
+    - lib/widgets/7.jpg

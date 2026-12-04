@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 
-const Color fbPrimary = Color(0xFF0167F8);
-const Color fbSecondary = Color(0xFF003BB3);
-const Color fbDarkPrimary = Color(0xFF021452);
-const Color fbLightPrimary = Color(0xFF74B7FB);
-const Color fbTextColorWhite = Color(0xFFFFFFFF);
+const String appName = 'Facebook';
+const Color brandPrimary = Color(0xFF969F84);
+const Color brandSecondary = Color(0xFFDDBEA7);
+const Color brandDark = Color(0xFF969F84);
+const Color brandLight = Color(0xFFF6E2CF);
+const Color appBackground = Color(0xFFF6F1EB);
+const Color brandSurface = Color(0xFFF8F4F8);
+const Color brandMuted = Color(0xFFC2C2C2);
